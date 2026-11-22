@@ -30,14 +30,20 @@ def onTextToSpeechMessageChanged(event):
 @rule("Play audio stream URL")
 @when("Item AudioStreamUrl changed")
 def onAudioStreamUrlChanged(event):
+    nop_value = 'NOP'
     stream_url = scope.items[event.itemName].toString()
 
     try:
-        if stream_url is not None and stream_url != '':
+        if stream_url == nop_value:
+            pass
+        elif stream_url is None or stream_url == '':
+            # clear the audio stream
+            Audio.playStream(scope.items[SINK_ITEM_NAME].toString(), None)
+        else:
             Audio.playStream(scope.items[SINK_ITEM_NAME].toString(), stream_url)
     finally:
         # reset the item to wait for the next message.
-        scope.events.postUpdate(event.itemName, '')
+        scope.events.postUpdate(event.itemName, nop_value)
 
 @rule("Play local audio file")
 @when("Item AudioFileLocation changed")
