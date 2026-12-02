@@ -24,7 +24,8 @@ String Zone_Porch
   { level="FF", external="true", displayIcon="groundfloor", displayOrder="20" }
 
 String Zone_Garage 
-  { level="FF", external="true", displayIcon="garage", displayOrder="21" }
+  { level="FF", external="true", displayIcon="garage", displayOrder="21",
+	closedSpaceNeighbors="FF_Foyer"  }
 
 String Zone_Patio 
   { level="FF", external="true", displayIcon="terrace", displayOrder="22",
