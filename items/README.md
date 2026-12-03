@@ -7,10 +7,10 @@ for the latest naming convention. The current convention snapshot is pasted belo
 1. The zones are defined as a String item with this pattern Zone_{name}:
         String Zone_GreatRoom                                                           
             { level="FF", displayIcon="player", displayOrder="1",                         
-              openSpaceSlaveNeighbors="FF_Kitchen" } 
+              openSpaceSecondaryNeighbors="FF_Kitchen" } 
       - The levels are the reversed mapping of the enums in Zone::Level.
       - Here are the list of supported attributes: level, external, openSpaceNeighbors,
-        openSpaceMasterNeighbors, openSpaceSlaveNeighbors, displayIcon, displayOrder.
+        openSpacePrimaryNeighbors, openSpaceSecondaryNeighbors, displayIcon, displayOrder.
        
 2. The individual OpenHab items are named after this convention:
         {zone_id}_{device_type}_{device_name}.

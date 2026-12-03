@@ -4,20 +4,20 @@
 
 String Zone_GreatRoom 
   { level="FF", displayIcon="player", displayOrder="1",
-    openSpaceSlaveNeighbors="FF_Kitchen" }
+    openSpaceSecondaryNeighbors="FF_Kitchen" }
 
 String Zone_Office 
   { level="FF", displayIcon="office", displayOrder="2",
-    openSpaceSlaveNeighbors="FF_Foyer" }
+    openSpaceSecondaryNeighbors="FF_Foyer" }
 
 String Zone_Kitchen 
   { level="FF", displayIcon="kitchen", displayOrder="3",
     openSpaceNeighbors="FF_Foyer",
-    openSpaceMasterNeighbors="FF_GreatRoom" }
+    openSpacePrimaryNeighbors="FF_GreatRoom" }
 
 String Zone_Foyer 
   { level="FF", displayIcon="groundfloor", displayOrder="4",
-    openSpaceMasterNeighbors="FF_Office",
+    openSpacePrimaryNeighbors="FF_Office",
     openSpaceNeighbors="SF_Lobby" }
 
 String Zone_Porch 
@@ -63,16 +63,16 @@ String Zone_LaundryRoom
 
 String Zone_BasementLobby 
   { level="BM", displayIcon="groundfloor", displayOrder="40",
-    openSpaceMasterNeighbors="BM_BasementRecRoom2"  }
+    openSpacePrimaryNeighbors="BM_BasementRecRoom2"  }
 
 String Zone_BasementRecRoom1 
   { level="BM", displayIcon="groundfloor", displayOrder="41",
-    openSpaceMasterNeighbors="BM_BasementRecRoom2",
-    openSpaceSlaveNeighbors="BM_BasementLobby" }
+    openSpacePrimaryNeighbors="BM_BasementRecRoom2",
+    openSpaceSecondaryNeighbors="BM_BasementLobby" }
 
 String Zone_BasementRecRoom2 
   { level="BM", displayIcon="groundfloor", displayOrder="42",
-    openSpaceSlaveNeighbors="BM_BasementRecRoom1, BM_BasementLobby" }
+    openSpaceSecondaryNeighbors="BM_BasementRecRoom1, BM_BasementLobby" }
 
 String Zone_BasementBedroom { level="BM", displayIcon="groundfloor", displayOrder="43" }
 String Zone_BasementWashroom { level="BM", displayIcon="groundfloor", displayOrder="44" }
