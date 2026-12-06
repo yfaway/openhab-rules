@@ -1,5 +1,14 @@
 Switch FF_Garage_Door "Garage Door" 
-  { channel="mqtt:topic:myBroker:garage:GarageDoorContact" }
+  { channel="mqtt:topic:myBroker:garage:GarageDoorTiltContact", wifi="false", autoReport="true"}
+Number FF_Garage_Door_BatteryPercentage "Garage Door Battery"
+  { channel="mqtt:topic:myBroker:garage:GarageDoorTiltContactBattery"}
+
+/**
+ * Door sensor is still there, but replaced w. a tilt sensor because the other one is not
+ * reliable when it is cold (material shrinks leading to false possitive off).
+ * Switch FF_Garage_Door "Garage Door" 
+ *  { channel="mqtt:topic:myBroker:garage:GarageDoorContact" }
+ */
 
 Number FF_Garage_Temperature "Garage Temperature [%.1f °C]" 
   { channel="mqtt:topic:myBroker:garage:GarageTemperature", unit="°C", wifi="false", autoReport="true" }

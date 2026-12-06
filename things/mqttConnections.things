@@ -330,6 +330,14 @@ Bridge mqtt:broker:myBroker [ host="localhost", secure=false ]
         [stateTopic="zigbee2mqtt/0xa4c1380a54d68fe9", transformationPattern="JSONPATH:$.humidity"]
       Type number : GarageTemperatureBattery "Garage Temperature Battery"
         [stateTopic="zigbee2mqtt/0xa4c1380a54d68fe9", transformationPattern="JSONPATH:$.battery"]
+
+		
+      Type switch : GarageDoorTiltContact "Garage Door Tilt"
+        [stateTopic="zigbee2mqtt/0xffffb40e0608dd1a",
+         commandTopic="zigbee2mqtt/0xffffb40e0608dd1a",
+         transformationPattern="JSONPATH:$.contact", on="false", off="true"]
+      Type number : GarageDoorTiltContactBattery "Garage Tilt Battery"
+        [stateTopic="zigbee2mqtt/0xffffb40e0608dd1a", transformationPattern="JSONPATH:$.battery"]
     }
 
     Thing topic masterWashroom {

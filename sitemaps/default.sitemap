@@ -157,6 +157,7 @@ sitemap default label="HV Home"
     Text label="Garage" icon="material:garage" {
         Frame label="Garage" {
             Switch item=FF_Garage_Door icon="material:roller_shades"
+            Default item=FF_Garage_Door_BatteryPercentage icon="battery"
 
             Default item=FF_Garage_Temperature icon="material:thermostat"
             Default item=FF_Garage_Humidity icon="material:water_drop"
